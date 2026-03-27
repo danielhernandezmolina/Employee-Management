@@ -1,4 +1,4 @@
-This is a console-based Java application designed to manage a company's workforce. The project serves as a practical implementation of Object-Oriented Programming (OOP) concepts, including inheritance, polymorphism, abstract classes, and interfaces.
+This is a console-based Java application designed to manage a company's workforce. The project serves as a practical implementation of Object-Oriented Programming concepts, including inheritance, polymorphism, abstract classes, and interfaces.
 
 Functions
 
